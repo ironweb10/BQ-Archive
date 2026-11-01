@@ -1,4 +1,4 @@
 # BQ-Archive
 BQ never die
 
-Working on a new tool to unblock bootloader and flash BQ phones
+I'm working on a new tool to unblock bootloader and flash BQ phones
